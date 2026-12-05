@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:49:29+09:00",
+ "generated_at": "2026-12-05T23:30:05+09:00",
  "dreamroad": {
   "names": {
    "028050": "삼성E&A",
@@ -15,70 +15,16 @@
   },
   "routine": {
    "last": {
-    "date": "2026-12-02",
-    "status": "ok",
-    "started": "2026-12-02T20:10:02+09:00",
-    "finished": "2026-12-02T21:12:30+09:00",
+    "date": "2026-12-04",
+    "status": "fail",
+    "started": "2026-12-05T13:49:27+09:00",
+    "finished": "2026-12-05T13:49:33+09:00",
     "steps": [
      {
       "name": "데이터 갱신 (update)",
-      "ok": true,
-      "detail": "2747종목, 새 봉 5,492개, 마지막 날 교체 0종목, 재수집 0종목",
-      "sec": 3373
-     },
-     {
-      "name": "테마 스냅샷 (themes)",
-      "ok": true,
-      "detail": "테마 142개 · 소속 897건",
-      "sec": 279
-     },
-     {
-      "name": "DR 후보 공시 (refresh-dart)",
-      "ok": true,
-      "detail": "후보 12종목: 새로 받음 12 (새 공시 23건) / 이미 최신 0",
-      "sec": 31
-     },
-     {
-      "name": "일일 스캔 (daily)",
-      "ok": true,
-      "detail": "reports/daily/scan_2026-12-02.md",
-      "sec": 27
-     },
-     {
-      "name": "watchlist 초안 (draft)",
-      "ok": true,
-      "detail": "data/watchlist_drafts/draft_2026-12-02.yaml (8종목) · 옵시디언 사본 저장",
+      "ok": false,
+      "detail": "KiwoomError: 토큰 응답에 필요한 값이 없습니다.",
       "sec": 6
-     },
-     {
-      "name": "전진 검증 (forward)",
-      "ok": true,
-      "detail": "reports/forward/forward_2026-12-02.md",
-      "sec": 28
-     },
-     {
-      "name": "체결 실측 (분봉)",
-      "ok": true,
-      "detail": "2건 측정 · 1호가 관통 1 · 닿기만 1",
-      "sec": 3
-     },
-     {
-      "name": "모의 장부 (paper)",
-      "ok": true,
-      "detail": "── 2026-12-02 평가 100,095,763 / 현금 100,095,763 / 보유 0종목",
-      "sec": 0
-     },
-     {
-      "name": "매수존 갱신 (안 산 중하단)",
-      "ok": true,
-      "detail": "갱신 2종목 (028050, 180640) · 초안에 없음 0 · 고정(lock) 0",
-      "sec": 0
-     },
-     {
-      "name": "다음날 주문표 (sheet)",
-      "ok": true,
-      "detail": "data/sheets/sheet_2026-12-03.md",
-      "sec": 0
      }
     ]
    },
@@ -229,9 +175,16 @@
      "note": null,
      "started": "2026-12-02T20:10:02+09:00",
      "finished": "2026-12-02T21:12:30+09:00"
+    },
+    {
+     "date": "2026-12-04",
+     "status": "fail",
+     "note": null,
+     "started": "2026-12-05T13:49:27+09:00",
+     "finished": "2026-12-05T13:49:33+09:00"
     }
    ],
-   "running": true
+   "running": false
   },
   "paper": {
    "last_date": "2026-12-02",
@@ -4590,6 +4543,41 @@
  },
  "commit_log": [
   {
+   "at": "2026-12-05 13:49:39",
+   "repo": "dashboard",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-05 13:49:35",
+   "repo": "closing-bet-bot",
+   "message": "푸시할 커밋 없음"
+  },
+  {
+   "at": "2026-12-05 13:49:34",
+   "repo": "dreamroad-bot-claude",
+   "message": "푸시할 커밋 없음"
+  },
+  {
+   "at": "2026-12-05 13:49:34",
+   "repo": "dashboard",
+   "message": "커밋 3f3b276 (파일 1 개)"
+  },
+  {
+   "at": "2026-12-05 13:49:33",
+   "repo": "closing-bet-bot",
+   "message": "바뀐 기록 없음"
+  },
+  {
+   "at": "2026-12-05 13:49:31",
+   "repo": "dreamroad-bot-claude",
+   "message": "건너뜀: 루틴 실행 중 (잠금 파일 있음)"
+  },
+  {
+   "at": "2026-12-05 13:49:31",
+   "repo": "dashboard",
+   "message": "내보내기 완료"
+  },
+  {
    "at": "2026-12-02 23:30:27",
    "repo": "dashboard",
    "message": "푸시 완료 (커밋 1 개)"
@@ -4753,41 +4741,6 @@
    "at": "2026-11-28 23:30:09",
    "repo": "closing-bet-bot",
    "message": "바뀐 기록 없음"
-  },
-  {
-   "at": "2026-11-28 23:30:08",
-   "repo": "dreamroad-bot-claude",
-   "message": "커밋 3d0bc4c (파일 12 개)"
-  },
-  {
-   "at": "2026-11-28 23:30:06",
-   "repo": "dashboard",
-   "message": "내보내기 완료"
-  },
-  {
-   "at": "2026-11-28 16:15:48",
-   "repo": "dashboard",
-   "message": "푸시할 커밋 없음"
-  },
-  {
-   "at": "2026-11-28 16:15:48",
-   "repo": "closing-bet-bot",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-11-28 16:15:43",
-   "repo": "dreamroad-bot-claude",
-   "message": "푸시할 커밋 없음"
-  },
-  {
-   "at": "2026-11-28 16:15:42",
-   "repo": "dashboard",
-   "message": "바뀐 기록 없음"
-  },
-  {
-   "at": "2026-11-28 16:15:42",
-   "repo": "closing-bet-bot",
-   "message": "커밋 8d35275 (파일 36 개)"
   }
  ]
 }
