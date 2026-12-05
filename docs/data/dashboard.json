@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:30:06+09:00",
+ "generated_at": "2026-12-05T13:49:29+09:00",
  "dreamroad": {
   "names": {
    "028050": "삼성E&A",
@@ -231,7 +231,7 @@
      "finished": "2026-12-02T21:12:30+09:00"
     }
    ],
-   "running": false
+   "running": true
   },
   "paper": {
    "last_date": "2026-12-02",
@@ -4590,6 +4590,41 @@
  },
  "commit_log": [
   {
+   "at": "2026-12-02 23:30:27",
+   "repo": "dashboard",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:21",
+   "repo": "closing-bet-bot",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:17",
+   "repo": "dreamroad-bot-claude",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:12",
+   "repo": "dashboard",
+   "message": "커밋 53d0f75 (파일 1 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:11",
+   "repo": "closing-bet-bot",
+   "message": "커밋 9fc428e (파일 48 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:10",
+   "repo": "dreamroad-bot-claude",
+   "message": "커밋 106e57f (파일 160 개)"
+  },
+  {
+   "at": "2026-12-02 23:30:08",
+   "repo": "dashboard",
+   "message": "내보내기 완료"
+  },
+  {
    "at": "2026-12-01 23:30:25",
    "repo": "dashboard",
    "message": "푸시 완료 (커밋 1 개)"
@@ -4753,41 +4788,6 @@
    "at": "2026-11-28 16:15:42",
    "repo": "closing-bet-bot",
    "message": "커밋 8d35275 (파일 36 개)"
-  },
-  {
-   "at": "2026-11-28 16:15:34",
-   "repo": "dreamroad-bot-claude",
-   "message": "건너뜀: 루틴 실행 중 (잠금 파일 있음)"
-  },
-  {
-   "at": "2026-11-28 16:15:33",
-   "repo": "dashboard",
-   "message": "내보내기 건너뜀: 드림로드 루틴 실행 중"
-  },
-  {
-   "at": "2026-11-25 23:30:26",
-   "repo": "dashboard",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-11-25 23:30:22",
-   "repo": "closing-bet-bot",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-11-25 23:30:18",
-   "repo": "dreamroad-bot-claude",
-   "message": "푸시 완료 (커밋 2 개)"
-  },
-  {
-   "at": "2026-11-25 23:30:13",
-   "repo": "dashboard",
-   "message": "커밋 ec7d549 (파일 1 개)"
-  },
-  {
-   "at": "2026-11-25 23:30:13",
-   "repo": "closing-bet-bot",
-   "message": "커밋 17342b8 (파일 66 개)"
   }
  ]
 }
