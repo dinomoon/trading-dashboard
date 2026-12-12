@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:30:05+09:00",
+ "generated_at": "2026-12-12T10:33:24+09:00",
  "dreamroad": {
   "names": {
    "028050": "삼성E&A",
@@ -184,7 +184,7 @@
      "finished": "2026-12-05T13:49:33+09:00"
     }
    ],
-   "running": false
+   "running": true
   },
   "paper": {
    "last_date": "2026-12-02",
@@ -4543,6 +4543,41 @@
  },
  "commit_log": [
   {
+   "at": "2026-12-05 23:30:16",
+   "repo": "dashboard",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-05 23:30:14",
+   "repo": "closing-bet-bot",
+   "message": "푸시할 커밋 없음"
+  },
+  {
+   "at": "2026-12-05 23:30:13",
+   "repo": "dreamroad-bot-claude",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-05 23:30:09",
+   "repo": "dashboard",
+   "message": "커밋 ccc9db0 (파일 1 개)"
+  },
+  {
+   "at": "2026-12-05 23:30:08",
+   "repo": "closing-bet-bot",
+   "message": "바뀐 기록 없음"
+  },
+  {
+   "at": "2026-12-05 23:30:08",
+   "repo": "dreamroad-bot-claude",
+   "message": "커밋 b641380 (파일 4 개)"
+  },
+  {
+   "at": "2026-12-05 23:30:06",
+   "repo": "dashboard",
+   "message": "내보내기 완료"
+  },
+  {
    "at": "2026-12-05 13:49:39",
    "repo": "dashboard",
    "message": "푸시 완료 (커밋 1 개)"
@@ -4704,41 +4739,6 @@
   },
   {
    "at": "2026-11-30 22:48:41",
-   "repo": "closing-bet-bot",
-   "message": "바뀐 기록 없음"
-  },
-  {
-   "at": "2026-11-30 22:48:40",
-   "repo": "dreamroad-bot-claude",
-   "message": "건너뜀: 루틴 실행 중 (잠금 파일 있음)"
-  },
-  {
-   "at": "2026-11-30 22:48:40",
-   "repo": "dashboard",
-   "message": "내보내기 건너뜀: 드림로드 루틴 실행 중"
-  },
-  {
-   "at": "2026-11-28 23:30:16",
-   "repo": "dashboard",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-11-28 23:30:13",
-   "repo": "closing-bet-bot",
-   "message": "푸시할 커밋 없음"
-  },
-  {
-   "at": "2026-11-28 23:30:13",
-   "repo": "dreamroad-bot-claude",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-11-28 23:30:09",
-   "repo": "dashboard",
-   "message": "커밋 89fa820 (파일 1 개)"
-  },
-  {
-   "at": "2026-11-28 23:30:09",
    "repo": "closing-bet-bot",
    "message": "바뀐 기록 없음"
   }
