@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:30:11+09:00",
+ "generated_at": "2026-12-20T23:30:10+09:00",
  "dreamroad": {
   "names": {
    "028050": "삼성E&A",
@@ -4825,6 +4825,41 @@
  },
  "commit_log": [
   {
+   "at": "2026-12-19 23:30:31",
+   "repo": "dashboard",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-19 23:30:26",
+   "repo": "closing-bet-bot",
+   "message": "푸시할 커밋 없음"
+  },
+  {
+   "at": "2026-12-19 23:30:25",
+   "repo": "dreamroad-bot-claude",
+   "message": "푸시 완료 (커밋 1 개)"
+  },
+  {
+   "at": "2026-12-19 23:30:19",
+   "repo": "dashboard",
+   "message": "커밋 ebb4af3 (파일 1 개)"
+  },
+  {
+   "at": "2026-12-19 23:30:17",
+   "repo": "closing-bet-bot",
+   "message": "바뀐 기록 없음"
+  },
+  {
+   "at": "2026-12-19 23:30:16",
+   "repo": "dreamroad-bot-claude",
+   "message": "커밋 447839b (파일 24 개)"
+  },
+  {
+   "at": "2026-12-19 23:30:12",
+   "repo": "dashboard",
+   "message": "내보내기 완료"
+  },
+  {
    "at": "2026-12-19 11:42:12",
    "repo": "dashboard",
    "message": "푸시 완료 (커밋 1 개)"
@@ -4988,41 +5023,6 @@
    "at": "2026-12-02 23:30:11",
    "repo": "closing-bet-bot",
    "message": "커밋 9fc428e (파일 48 개)"
-  },
-  {
-   "at": "2026-12-02 23:30:10",
-   "repo": "dreamroad-bot-claude",
-   "message": "커밋 106e57f (파일 160 개)"
-  },
-  {
-   "at": "2026-12-02 23:30:08",
-   "repo": "dashboard",
-   "message": "내보내기 완료"
-  },
-  {
-   "at": "2026-12-01 23:30:25",
-   "repo": "dashboard",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-12-01 23:30:23",
-   "repo": "closing-bet-bot",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-12-01 23:30:18",
-   "repo": "dreamroad-bot-claude",
-   "message": "푸시 완료 (커밋 1 개)"
-  },
-  {
-   "at": "2026-12-01 23:30:10",
-   "repo": "dashboard",
-   "message": "커밋 d7c40c3 (파일 1 개)"
-  },
-  {
-   "at": "2026-12-01 23:30:10",
-   "repo": "closing-bet-bot",
-   "message": "커밋 dde9b67 (파일 50 개)"
   }
  ]
 }
